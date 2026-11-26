@@ -1,7 +1,13 @@
 ## Ciao, sono Luca! 👋
 
-Mi piace imparare, sperimentare e costruire progetti, un passo alla volta.
+Studio informatica e mi piace trasformare idee ed esigenze concrete in piccoli progetti software. In questo periodo sto approfondendo HTML, JavaScript, SQL e Python.
 
-Qui raccolgo i miei progetti e le cose nuove che scopro lungo il percorso.
+### Cosa sto costruendo
 
-Grazie per essere passato! ✨
+Sto sviluppando un'app per rendere più semplice condividere notizie e gestire le prenotazioni degli eventi di una comunità.
+
+### Anche fuori dal codice
+
+Dedico tempo al volontariato e all'organizzazione di attività. Mi piace collaborare, affrontare problemi e imparare facendo.
+
+Qui raccolgo progetti, esperimenti e progressi. Grazie per essere passato! ✨
